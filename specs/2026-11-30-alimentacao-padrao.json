@@ -1,0 +1,9 @@
+{
+  "tipo": "card",
+  "layout": "pergunta",
+  "arquivo": "2026-11-30-alimentacao-padrao",
+  "etiqueta": "Pergunta de cliente",
+  "titulo": ["Liguei o chuveiro", "e a luz da casa", "**ficou fraca.**", "**É normal?**"],
+  "resposta": "Não é. Muitas vezes o **fio que sai do padrão até o quadro** é fino para tudo o que a casa liga hoje. Ele esquenta, a tensão cai e a luz fraqueja.",
+  "cta": "Eu avalio a carga e dimensiono o fio certo."
+}

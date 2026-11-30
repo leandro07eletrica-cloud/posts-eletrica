@@ -1,0 +1,16 @@
+{
+  "tipo": "reel",
+  "arquivo": "2026-12-03-aterramento",
+  "etiqueta": "Dica de eletricista",
+  "titulo": ["Aterramento:", "**para que serve?**"],
+  "subtitulo": "É o caminho seguro para a corrente que escapa.",
+  "itens": [
+    "Ajuda a evitar **choque** na carcaça de aparelhos",
+    "Junto com o **DR**, protege contra fuga de corrente",
+    "Tomada de 3 pinos **sem terra** não protege nada"
+  ],
+  "alerta": "Nunca use cano de água ou gás como terra: **chame um eletricista.**",
+  "cta": "Eu verifico e instalo o aterramento certo.",
+  "musica": 3,
+  "tema": "amarelo"
+}
