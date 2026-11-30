@@ -14,7 +14,7 @@ Contagem do limite do plano Free do Metricool (20 agendamentos por mês). Uma li
 | 29/10 18:30 | Instagram | Reels (escuro) | Faltou energia só na sua casa ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=7757547427782477107)) | Agendado |
 | 29/10 18:30 | Google Meu Negócio | Texto + capa | Faltou energia só na sua casa ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=-3180055402412684632)) | Agendado |
 
-## Novembro 2026 · total no mês: 16
+## Novembro 2026 · total no mês: 18
 
 | Data | Rede | Formato | Tema | Status |
 |---|---|---|---|---|
@@ -34,5 +34,14 @@ Contagem do limite do plano Free do Metricool (20 agendamentos por mês). Uma li
 | 23/11 18:30 | Google Meu Negócio | Texto + card | Pane depois do temporal: sinais na instalação ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=4747772941488636525)) | Agendado |
 | 26/11 18:30 | Instagram | Reels (escuro) | Benjamim e extensão: gambiarra perigosa ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=-8515573199227501699)) | Agendado |
 | 26/11 18:30 | Google Meu Negócio | Texto + capa | Benjamim e extensão: gambiarra perigosa ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=-1049189820914710784)) | Agendado |
+| 30/11 18:30 | Instagram | Card (pergunta) | Luz fraca ao ligar o chuveiro: alimentação do padrão até a casa ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=4811617625558174292)) | Agendado |
+| 30/11 18:30 | Google Meu Negócio | Texto + card | Luz fraca ao ligar o chuveiro: alimentação do padrão até a casa ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=-7749096588975453822)) | Agendado |
 
-Última execução da rotina semanal: 23/11/2026 06:36 (Drive sem fotos novas)
+## Dezembro 2026 · total no mês: 2
+
+| Data | Rede | Formato | Tema | Status |
+|---|---|---|---|---|
+| 03/12 18:30 | Instagram | Reels (amarelo) | Aterramento: para que serve ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=-3170855182944155772)) | Agendado |
+| 03/12 18:30 | Google Meu Negócio | Texto + capa | Aterramento: para que serve ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=8934630183181503672)) | Agendado |
+
+Última execução da rotina semanal: 30/11/2026 06:36 (Drive sem fotos novas)
