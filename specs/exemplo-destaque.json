@@ -1,0 +1,9 @@
+{
+  "tipo": "card",
+  "layout": "destaque",
+  "arquivo": "exemplo-destaque",
+  "etiqueta": "Falta de energia",
+  "icone": "lampada",
+  "titulo": ["Faltou luz", "**só na sua casa?**"],
+  "apoio": "Se os vizinhos têm energia, o problema pode estar no padrão, no quadro ou na fiação. Eu faço o diagnóstico."
+}

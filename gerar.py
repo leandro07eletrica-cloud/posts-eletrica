@@ -29,6 +29,7 @@ Layouts de card (campo "layout", padrão "lista"):
 import html, json, os, re, shutil, subprocess, sys, tempfile
 import numpy as np, wave
 from playwright.sync_api import sync_playwright
+from novos import NOVOS
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 
@@ -68,6 +69,8 @@ def montar_card_especial(spec):
 
 def montar_html(spec):
     reel = spec["tipo"] == "reel"
+    if not reel and spec.get("layout") in NOVOS:
+        return NOVOS[spec["layout"]](spec), 0
     if not reel and spec.get("layout", "lista") != "lista":
         return montar_card_especial(spec)
     modelo = open(os.path.join(BASE, "modelos", "reel.html" if reel else "card.html"), encoding="utf-8").read()

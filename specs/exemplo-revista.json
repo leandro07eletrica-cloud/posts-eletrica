@@ -1,0 +1,9 @@
+{
+  "tipo": "card",
+  "layout": "revista",
+  "arquivo": "exemplo-revista",
+  "etiqueta": "Dica de eletricista",
+  "icone": "chuveiro",
+  "titulo": ["Choque no", "chuveiro **não é**", "normal."],
+  "apoio": "É sinal de fuga de corrente ou falta de aterramento. Antes que piore, chame um eletricista."
+}

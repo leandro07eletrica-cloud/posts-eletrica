@@ -1,0 +1,12 @@
+{
+  "tipo": "card",
+  "layout": "antes-depois",
+  "arquivo": "exemplo-antes-depois",
+  "titulo": ["O que fica **atrás da tomada**", "é o que importa."],
+  "antes": "fotos/2026-12-11-tomada-antes.jpg",
+  "depois": "fotos/2026-12-11-tomada-depois.jpg",
+  "enquadramento_antes": "55% 62%",
+  "enquadramento_depois": "50% 58%",
+  "nota_antes": "Fio flexível solto no parafuso e ponte com fio **descascado**.",
+  "nota_depois": "**Terminal em cada fio** e ligação organizada, sem ponta solta."
+}
