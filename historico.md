@@ -37,11 +37,15 @@ Contagem do limite do plano Free do Metricool (20 agendamentos por mês). Uma li
 | 30/11 18:30 | Instagram | Card (pergunta) | Luz fraca ao ligar o chuveiro: alimentação do padrão até a casa ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=4811617625558174292)) | Agendado |
 | 30/11 18:30 | Google Meu Negócio | Texto + card | Luz fraca ao ligar o chuveiro: alimentação do padrão até a casa ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=-7749096588975453822)) | Agendado |
 
-## Dezembro 2026 · total no mês: 2
+## Dezembro 2026 · total no mês: 6
 
 | Data | Rede | Formato | Tema | Status |
 |---|---|---|---|---|
 | 03/12 18:30 | Instagram | Reels (amarelo) | Aterramento: para que serve ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=-3170855182944155772)) | Agendado |
 | 03/12 18:30 | Google Meu Negócio | Texto + capa | Aterramento: para que serve ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=8934630183181503672)) | Agendado |
+| 14/12 18:30 | Instagram | Card (antes-depois) | Tomada: ligação refeita com terminal (fotos Drive "Tomada antes" e "Tomada depois" de 11/12, repo fotos/2026-12-11-tomada-*.jpg) ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=6432785182783522001)) | Agendado |
+| 14/12 18:30 | Google Meu Negócio | Texto + card | Tomada: ligação refeita com terminal (fotos "Tomada antes/depois") ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=2722383203935732702)) | Agendado |
+| 17/12 18:30 | Instagram | Reels (escuro) | Fuga de corrente: conta alta no verão ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=-4957788524701529136)) | Agendado |
+| 17/12 18:30 | Google Meu Negócio | Texto + capa | Fuga de corrente: conta alta no verão ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=2897304670241769863)) | Agendado |
 
-Última execução da rotina semanal: 30/11/2026 06:36 (Drive sem fotos novas)
+Última execução da rotina semanal: 14/12/2026 06:36 (Drive: fotos "Tomada antes" e "Tomada depois" de 11/12 usadas no card de segunda. Semana de 07/12 não rodou.)
