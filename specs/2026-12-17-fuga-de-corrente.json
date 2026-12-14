@@ -1,0 +1,16 @@
+{
+  "tipo": "reel",
+  "arquivo": "2026-12-17-fuga-de-corrente",
+  "etiqueta": "Conta alta no verão?",
+  "titulo": ["Pode ser", "**fuga de corrente**"],
+  "subtitulo": "Energia escapando pela instalação, sem você ver.",
+  "itens": [
+    "Conta subiu sem você **usar mais** nada",
+    "**Choquinho** em torneira, chuveiro ou geladeira",
+    "**DR desarmando** sem motivo aparente"
+  ],
+  "alerta": "Não tente achar o defeito sozinho: **chame um eletricista.**",
+  "cta": "Eu faço o teste e procuro a origem.",
+  "musica": 1,
+  "tema": "escuro"
+}
