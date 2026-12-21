@@ -37,7 +37,7 @@ Contagem do limite do plano Free do Metricool (20 agendamentos por mês). Uma li
 | 30/11 18:30 | Instagram | Card (pergunta) | Luz fraca ao ligar o chuveiro: alimentação do padrão até a casa ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=4811617625558174292)) | Agendado |
 | 30/11 18:30 | Google Meu Negócio | Texto + card | Luz fraca ao ligar o chuveiro: alimentação do padrão até a casa ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=-7749096588975453822)) | Agendado |
 
-## Dezembro 2026 · total no mês: 6
+## Dezembro 2026 · total no mês: 10
 
 | Data | Rede | Formato | Tema | Status |
 |---|---|---|---|---|
@@ -47,5 +47,9 @@ Contagem do limite do plano Free do Metricool (20 agendamentos por mês). Uma li
 | 14/12 18:30 | Google Meu Negócio | Texto + card | Tomada: ligação refeita com terminal (fotos "Tomada antes/depois") ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=2722383203935732702)) | Agendado |
 | 17/12 18:30 | Instagram | Reels (escuro) | Fuga de corrente: conta alta no verão ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=-4957788524701529136)) | Agendado |
 | 17/12 18:30 | Google Meu Negócio | Texto + capa | Fuga de corrente: conta alta no verão ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=2897304670241769863)) | Agendado |
+| 21/12 18:30 | Instagram | Card (destaque) | DPS: raio perto queima aparelho ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=6886077005159286363)) | Agendado |
+| 21/12 18:30 | Google Meu Negócio | Texto + card | DPS: raio perto queima aparelho ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=4506727628359419323)) | Agendado |
+| 24/12 18:30 | Instagram | Reels (amarelo) | Chuveiro com cheiro de queimado ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=-65035129835797183)) | Agendado |
+| 24/12 18:30 | Google Meu Negócio | Texto + capa | Chuveiro com cheiro de queimado ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=-9039073721211271257)) | Agendado |
 
-Última execução da rotina semanal: 14/12/2026 06:36 (Drive: fotos "Tomada antes" e "Tomada depois" de 11/12 usadas no card de segunda. Semana de 07/12 não rodou.)
+Última execução da rotina semanal: 21/12/2026 06:36 (Drive: nenhuma foto nova desde 14/12.)
