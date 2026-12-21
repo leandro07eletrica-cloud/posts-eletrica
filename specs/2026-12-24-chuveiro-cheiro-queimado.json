@@ -1,0 +1,16 @@
+{
+  "tipo": "reel",
+  "arquivo": "2026-12-24-chuveiro-cheiro-queimado",
+  "etiqueta": "Dica de eletricista",
+  "titulo": ["Chuveiro com", "cheiro de", "**queimado?**"],
+  "subtitulo": "Esse cheiro é um aviso, não é normal.",
+  "itens": [
+    "**Fio fino** para a potência do chuveiro",
+    "**Conexão frouxa** ou emenda esquentando",
+    "**Disjuntor errado** para o circuito"
+  ],
+  "alerta": "Desligue o disjuntor e **não use até alguém olhar.**",
+  "cta": "Eu confiro fiação, conexão e disjuntor.",
+  "musica": 2,
+  "tema": "amarelo"
+}
