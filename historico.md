@@ -51,5 +51,6 @@ Contagem do limite do plano Free do Metricool (20 agendamentos por mês). Uma li
 | 21/12 18:30 | Google Meu Negócio | Texto + card | DPS: raio perto queima aparelho ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=4506727628359419323)) | Agendado |
 | 24/12 18:30 | Instagram | Reels (amarelo) | Chuveiro com cheiro de queimado ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=-65035129835797183)) | Agendado |
 | 24/12 18:30 | Google Meu Negócio | Texto + capa | Chuveiro com cheiro de queimado ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=-9039073721211271257)) | Agendado |
+| 23/12 17:08 | Instagram | Reels (avulso, vídeo do Leandro feito com IA, HeyGen) | Disjuntor desarmando ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=7020317659305035064)) | Agendado |
 
 Última execução da rotina semanal: 21/12/2026 06:36 (Drive: nenhuma foto nova desde 14/12.)
