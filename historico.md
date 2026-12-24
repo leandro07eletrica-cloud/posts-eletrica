@@ -37,7 +37,7 @@ Contagem do limite do plano Free do Metricool (20 agendamentos por mês). Uma li
 | 30/11 18:30 | Instagram | Card (pergunta) | Luz fraca ao ligar o chuveiro: alimentação do padrão até a casa ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=4811617625558174292)) | Agendado |
 | 30/11 18:30 | Google Meu Negócio | Texto + card | Luz fraca ao ligar o chuveiro: alimentação do padrão até a casa ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=-7749096588975453822)) | Agendado |
 
-## Dezembro 2026 · total no mês: 12
+## Dezembro 2026 · total no mês: 13
 
 | Data | Rede | Formato | Tema | Status |
 |---|---|---|---|---|
@@ -53,5 +53,6 @@ Contagem do limite do plano Free do Metricool (20 agendamentos por mês). Uma li
 | 24/12 18:30 | Google Meu Negócio | Texto + capa | Chuveiro com cheiro de queimado ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=-9039073721211271257)) | Agendado |
 | 23/12 17:08 | Instagram | Reels (avulso, vídeo do Leandro feito com IA, HeyGen) | Disjuntor desarmando ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=7020317659305035064)) | Agendado |
 | 23/12 18:30 | Google Meu Negócio | Texto + card (revista) | Disjuntor desarmando ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=-4293350307896343341)) | Agendado |
+| 26/12 18:30 | Instagram | Reels (avulso, vídeo do Leandro feito com IA, HeyGen) | Faltou luz só na sua casa: o que conferir ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=-3795841659129739820)) | Agendado |
 
 Última execução da rotina semanal: 21/12/2026 06:36 (Drive: nenhuma foto nova desde 14/12.)
