@@ -1,0 +1,9 @@
+{
+  "tipo": "card",
+  "layout": "destaque",
+  "arquivo": "2026-12-26-faltou-luz-google",
+  "etiqueta": "Falta de energia",
+  "icone": "lampada",
+  "titulo": ["Faltou luz", "**só na sua casa?**"],
+  "apoio": "Veja os vizinhos e o disjuntor geral. Se ele cair de novo, não insista: chame um eletricista."
+}
