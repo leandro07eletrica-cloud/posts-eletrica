@@ -1,0 +1,9 @@
+{
+  "tipo": "card",
+  "layout": "revista",
+  "arquivo": "2026-12-28-quadro-velho",
+  "etiqueta": "Dica de eletricista",
+  "icone": "quadro",
+  "titulo": ["Seu quadro", "**já passou**", "da hora?"],
+  "apoio": "Fusível, disjuntor esquentando ou fio solto no quadro de distribuição são sinais de que é hora de trocar."
+}
