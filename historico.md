@@ -37,7 +37,7 @@ Contagem do limite do plano Free do Metricool (20 agendamentos por mês). Uma li
 | 30/11 18:30 | Instagram | Card (pergunta) | Luz fraca ao ligar o chuveiro: alimentação do padrão até a casa ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=4811617625558174292)) | Agendado |
 | 30/11 18:30 | Google Meu Negócio | Texto + card | Luz fraca ao ligar o chuveiro: alimentação do padrão até a casa ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=-7749096588975453822)) | Agendado |
 
-## Dezembro 2026 · total no mês: 14
+## Dezembro 2026 · total no mês: 18
 
 | Data | Rede | Formato | Tema | Status |
 |---|---|---|---|---|
@@ -55,5 +55,9 @@ Contagem do limite do plano Free do Metricool (20 agendamentos por mês). Uma li
 | 23/12 18:30 | Google Meu Negócio | Texto + card (revista) | Disjuntor desarmando ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=-4293350307896343341)) | Agendado |
 | 26/12 18:30 | Instagram | Reels (avulso, vídeo do Leandro feito com IA, HeyGen) | Faltou luz só na sua casa: o que conferir ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=-3795841659129739820)) | Agendado |
 | 26/12 18:30 | Google Meu Negócio | Texto + card (destaque) | Faltou luz só na sua casa: o que conferir ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=-1152785533924261365)) | Agendado |
+| 28/12 18:30 | Instagram | Card (revista) | Quadro de distribuição velho: sinais de que é hora de trocar ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=3269714899384157881)) | Agendado |
+| 28/12 18:30 | Google Meu Negócio | Texto + card | Quadro de distribuição velho: sinais de que é hora de trocar ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=8503705661199042000)) | Agendado |
+| 31/12 18:30 | Instagram | Reels (escuro) | Fiação antiga em casa reformada ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=3644429397543177922)) | Agendado |
+| 31/12 18:30 | Google Meu Negócio | Texto + capa | Fiação antiga em casa reformada ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=1098782999997663098)) | Agendado |
 
-Última execução da rotina semanal: 21/12/2026 06:36 (Drive: nenhuma foto nova desde 14/12.)
+Última execução da rotina semanal: 28/12/2026 06:36 (Drive: nenhuma foto nova desde 14/12.)
