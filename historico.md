@@ -37,7 +37,7 @@ Contagem do limite do plano Free do Metricool (20 agendamentos por mês). Uma li
 | 30/11 18:30 | Instagram | Card (pergunta) | Luz fraca ao ligar o chuveiro: alimentação do padrão até a casa ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=4811617625558174292)) | Agendado |
 | 30/11 18:30 | Google Meu Negócio | Texto + card | Luz fraca ao ligar o chuveiro: alimentação do padrão até a casa ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=-7749096588975453822)) | Agendado |
 
-## Dezembro 2026 · total no mês: 18
+## Dezembro 2026 · total no mês: 19
 
 | Data | Rede | Formato | Tema | Status |
 |---|---|---|---|---|
@@ -59,5 +59,12 @@ Contagem do limite do plano Free do Metricool (20 agendamentos por mês). Uma li
 | 28/12 18:30 | Google Meu Negócio | Texto + card | Quadro de distribuição velho: sinais de que é hora de trocar ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=8503705661199042000)) | Agendado |
 | 31/12 18:30 | Instagram | Reels (escuro) | Fiação antiga em casa reformada ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=3644429397543177922)) | Agendado |
 | 31/12 18:30 | Google Meu Negócio | Texto + capa | Fiação antiga em casa reformada ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=1098782999997663098)) | Agendado |
+| 30/12 18:30 | Instagram | Carrossel avulso (antes-depois + caso-real) | Bomba que só ligava no manual: relé térmico e relé de nível (fotos enviadas no chat, repo fotos/2026-12-29-bomba-*.jpg) ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=452797774431274426)) | Agendado |
+
+## Janeiro 2027 · total no mês: 1
+
+| Data | Rede | Formato | Tema | Status |
+|---|---|---|---|---|
+| 02/01 18:30 | Google Meu Negócio | Texto + card (avulso, antes-depois) | Bomba que só ligava no manual: relé térmico e relé de nível ([Metricool](https://app.metricool.com/planner/calendar?blogId=7610648&openWithPostUuid=-5077096958506385)) | Agendado |
 
 Última execução da rotina semanal: 28/12/2026 06:36 (Drive: nenhuma foto nova desde 14/12.)
